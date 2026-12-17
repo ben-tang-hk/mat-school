@@ -1,7 +1,7 @@
 # 馬仔學堂 Wiki Index
 
 > 香港賽馬知識庫。每個條目一個連結 + 一句摘要。
-> Last updated: 2026-09-06 | Total pages: 52
+> Last updated: 2026-09-06 | Total pages: 65
 
 ## Concepts
 
