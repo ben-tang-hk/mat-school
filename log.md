@@ -207,3 +207,10 @@
 - 之後在此帳戶下繼續維護，並遵循 SCHEMA.md 慣例。
 
 
+
+## [2026-12-17] correction | 證據等級與口徑更正
+- 新增證據等級 A/B/C/D。
+- York place-quinella 71% 數字已更正：屬口徑（caliber）錯誤。
+- 賠率區間（odds-interval）相關主張已撤回。
+- 泥地大熱勝率（dirt favourite win rate）已更正為 21.1%。
+- Bio-SCAN 79% 已標記為 D 級、未經核實（unverified）。
