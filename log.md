@@ -201,3 +201,9 @@
 - S5-4 福伊錦標：三重彩走漏#2 驁霸（用戶3注都冇包#2，#2跑第3）
 - S4-1 #1 遠飛標槍 評分[121]最高但只得第4，#4 精誠所至 跑出頭馬
 - 更新 index.md — Total pages: 50 → 51（Comparisons +1）
+## [2026-12-17] takeover | Muse (ben-tang-hk) 接手維護 mat-school
+- Wiki 已由 Muse (ben-tang-hk) 從 ben61224756-max/mat-school 接手。
+- 內容已下載到本機。
+- 之後在此帳戶下繼續維護，並遵循 SCHEMA.md 慣例。
+
+
