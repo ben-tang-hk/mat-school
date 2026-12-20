@@ -201,16 +201,20 @@
 - S5-4 福伊錦標：三重彩走漏#2 驁霸（用戶3注都冇包#2，#2跑第3）
 - S4-1 #1 遠飛標槍 評分[121]最高但只得第4，#4 精誠所至 跑出頭馬
 - 更新 index.md — Total pages: 50 → 51（Comparisons +1）
-## [2026-12-17] takeover | Muse (ben-tang-hk) 接手維護 mat-school
-- Wiki 已由 Muse (ben-tang-hk) 從 ben61224756-max/mat-school 接手。
-- 內容已下載到本機。
-- 之後在此帳戶下繼續維護，並遵循 SCHEMA.md 慣例。
 
+## [2026-12-17] takeover | 由 ben-tang-hk 接手維護
+- Wiki 已由 Muse (ben-tang-hk) 從 ben61224756-max/mat-school 接手，內容已下載到本機 ~/workspace/mat-school/，新 repo：https://github.com/ben-tang-hk/mat-school
+- 之後喺此帳戶下繼續維護，遵循 SCHEMA.md 慣例（frontmatter、wikilinks、index.md 登記、log.md 記錄）
 
+## [2026-12-17] audit-corrections | 證據等級＋口徑更正（SEER-Horse 審計 §9 第二優先／§12）
+- SCHEMA.md：新增 evidence_level A/B/C/D 證據等級欄位說明，confidence 自評棄用（舊頁保留、新頁唔填；未補 evidence_level 前數字按 D 級處理）
+- york-ebor-festival-review-20260819.md＋index.md：約克「位置Q 71%」口徑更正——12/17 係推介馬入三甲比例，唔係位置Q命中率（位置Q場次命中 7/7 另計）
+- seer-horse-market-engine.md：寫入 §12 結論——賠率區間主張撤銷（衍生報告自製錯誤表）、泥地大熱勝率更正 21.1%（147 場口徑，舊數 10% 係 10 場）、大熱約 28%（41/147）B 級先驗、檔位優勢已被市場定價、體重變化 C 級假設、「市場失靈」詮釋撤銷
+- bio-scan-diagnosis.md＋index.md：79% 標查無實證（D 級）
+- index.md 計數修正：Total pages 52 → 65 內容頁（共 69 個 .md），補登 15 篇未入索引頁
+- 本機 commit；推送 ben-tang-hk/mat-school 待上層以 browser／憑證處理（本機 remote 仍係舊 repo ben61224756-max/mat-school，未推送）
 
-## [2026-12-17] correction | 證據等級與口徑更正
-- 新增證據等級 A/B/C/D。
-- York place-quinella 71% 數字已更正：屬口徑（caliber）錯誤。
-- 賠率區間（odds-interval）相關主張已撤回。
-- 泥地大熱勝率（dirt favourite win rate）已更正為 21.1%。
-- Bio-SCAN 79% 已標記為 D 級、未經核實（unverified）。
+## [2026-12-20] comparison | 沙田覆盤 2026-12-20（SEER-Horse三版）
+- Created: sha-tin-review-20261220.md（11場148匹，三版五項指標分開計，evidence_level C，wikilinks 4）
+- 核心發現：深讀調整單日淨效益為負（對V9 W7→6、位置Q3→1）；核心配搭瓶頸；C103四觸發混合；君達得禁膽剔除後第3
+- Updated index.md — Total pages: 65 → 66
