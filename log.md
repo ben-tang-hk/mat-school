@@ -218,3 +218,8 @@
 - Created: sha-tin-review-20261220.md（11場148匹，三版五項指標分開計，evidence_level C，wikilinks 4）
 - 核心發現：深讀調整單日淨效益為負（對V9 W7→6、位置Q3→1）；核心配搭瓶頸；C103四觸發混合；君達得禁膽剔除後第3
 - Updated index.md — Total pages: 65 → 66
+
+## [2026-12-24] comparison | 跑馬地覆盤 2026-12-23（SEER-Horse三版）
+- Created: happy-valley-review-20261223.md（9場108匹，三版五項指標分開計，evidence_level C，wikilinks 4）
+- 核心發現：三版W均6/9；深讀首選勝4/9但推薦入前四17/27低過V9；task10位置Q4/9；深讀R7四重彩順序全中、R8四連環；禁作膽三匹同跑第3；影子核心S2零差異、C103無觸發
+- Updated index.md — Total pages: 66 → 67
