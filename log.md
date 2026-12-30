@@ -228,3 +228,8 @@
 - Created: sha-tin-review-20261226.md（11場146匹，三版五項指標分開計，evidence_level C，wikilinks 4）
 - 核心發現：task10 W6/11但位置Q0/11；深讀R7修訂首四0入頭四、泰坦冷腳第3；無四重彩/四連環；C103累計4賽日/40場/13觸發
 - Updated index.md — Total pages: 67 → 68
+
+## [2026-12-29] comparison | 跑馬地覆盤 2026-12-29（SEER-Horse三版）
+- Created: happy-valley-review-20261229.md（9場108匹，三版五項指標分開計，evidence_level C，wikilinks 4）
+- 核心發現：task10 W5/9但核心0/9；深讀位置Q0/9；R6三版一致全失核心；RaceSim標準頭四含頭馬6/9只記錄；C103累計5賽日/49場/17觸發
+- Updated index.md
