@@ -233,3 +233,8 @@
 - Created: happy-valley-review-20261229.md（9場108匹，三版五項指標分開計，evidence_level C，wikilinks 4）
 - 核心發現：task10 W5/9但核心0/9；深讀位置Q0/9；R6三版一致全失核心；RaceSim標準頭四含頭馬6/9只記錄；C103累計5賽日/49場/17觸發
 - Updated index.md
+
+## [2027-01-01] comparison | 沙田覆盤 2027-01-01（SEER-Horse三版加最終版）
+- Created: sha-tin-review-20270101.md（11場141匹，四版五項指標分開計，最終版獨立唔混三版，evidence_level C，wikilinks 4）
+- 核心發現：最終版換入9匹入頭四5對換出2，四選覆蓋升但位置Q不變、C45跌1；R3四連環；C103累計6賽日/60場/21觸發
+- Updated index.md
